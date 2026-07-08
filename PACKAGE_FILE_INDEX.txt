@@ -1,0 +1,16 @@
+﻿r97b_component_weight_rules.md`t1550
+r97b_design_tokens_v1.md`t1497
+r97b_four_layer_visual_rules.md`t1591
+r97b_teacher_facing_copy_rules.md`t1563
+r97b_v1_polish_build_result.json`t752
+r97b_v1_polish_preview.html`t1622334
+r97b_visual_baseline_decision.md`t1711
+README.md`t2136
+screenshot_manifest.json`t27999
+screenshots/after_r97b_v1_polish.png`t678833
+screenshots/before_r97b.png`t835286
+tools/build_r97b_v1_polish_preview.cjs`t13980
+tools/capture_r97b_v1_visual_smoke.cjs`t12965
+validator/validate_1013V_V1_r97b_visual_baseline.py`t7490
+validator_result.json`t298
+visual_smoke_result.json`t318

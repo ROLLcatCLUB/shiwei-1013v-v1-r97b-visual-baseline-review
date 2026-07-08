@@ -1,0 +1,12 @@
+{
+  "stage": "1013V_V1_R97B_VISUAL_BASELINE_AND_SHELL_TOKENS",
+  "source": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R97B_TEACHER_SHELL_EXPERIENCE_POLISH_AND_STALE_CONTENT_CLEANUP/r97b_clean_shell_context_preview.html",
+  "target": "outputs/1013V_VISUAL_SYSTEM_POLISH_LINE/V1_R97B_VISUAL_BASELINE_AND_SHELL_TOKENS/r97b_v1_polish_preview.html",
+  "source_modified": false,
+  "derived_preview_created": true,
+  "injected_style_id": "style-1013V-V1-r97b-visual-baseline-polish",
+  "injected_script_id": "script-1013V-V1-r97b-teacher-facing-copy-polish",
+  "source_sha256": "F2F142B857A5BE9982F5C0F3AB6115BA1B2D598D6ED6613B775B983D8105A8FE",
+  "target_sha256": "C6490664904CB62FEC44BA7FEDE50214A36E97733CA4D8ED59FBA3EE615E7FFD",
+  "bytes": 1622334
+}

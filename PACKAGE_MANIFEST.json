@@ -1,0 +1,96 @@
+﻿{
+    "stage":  "1013V_VISUAL_SYSTEM_POLISH_LINE",
+    "phase":  "V1_R97B_VISUAL_BASELINE_AND_SHELL_TOKENS",
+    "current_visual_baseline":  "R97B",
+    "generated_at":  "2026-07-08T17:02:00.2001121Z",
+    "source_r97b_modified":  false,
+    "boundary":  {
+                     "provider_called":  false,
+                     "database_written":  false,
+                     "feishu_written":  false,
+                     "formal_apply_performed":  false,
+                     "r21_modified":  false,
+                     "r36_modified":  false,
+                     "frontend_home_promoted":  false
+                 },
+    "key_files":  [
+                      "README.md",
+                      "r97b_visual_baseline_decision.md",
+                      "r97b_four_layer_visual_rules.md",
+                      "r97b_design_tokens_v1.md",
+                      "r97b_teacher_facing_copy_rules.md",
+                      "r97b_component_weight_rules.md",
+                      "r97b_v1_polish_preview.html",
+                      "screenshots/before_r97b.png",
+                      "screenshots/after_r97b_v1_polish.png",
+                      "screenshot_manifest.json",
+                      "validator_result.json"
+                  ],
+    "file_count":  16,
+    "files":  [
+                  {
+                      "path":  "r97b_component_weight_rules.md",
+                      "bytes":  1550
+                  },
+                  {
+                      "path":  "r97b_design_tokens_v1.md",
+                      "bytes":  1497
+                  },
+                  {
+                      "path":  "r97b_four_layer_visual_rules.md",
+                      "bytes":  1591
+                  },
+                  {
+                      "path":  "r97b_teacher_facing_copy_rules.md",
+                      "bytes":  1563
+                  },
+                  {
+                      "path":  "r97b_v1_polish_build_result.json",
+                      "bytes":  752
+                  },
+                  {
+                      "path":  "r97b_v1_polish_preview.html",
+                      "bytes":  1622334
+                  },
+                  {
+                      "path":  "r97b_visual_baseline_decision.md",
+                      "bytes":  1711
+                  },
+                  {
+                      "path":  "README.md",
+                      "bytes":  2136
+                  },
+                  {
+                      "path":  "screenshot_manifest.json",
+                      "bytes":  27999
+                  },
+                  {
+                      "path":  "screenshots/after_r97b_v1_polish.png",
+                      "bytes":  678833
+                  },
+                  {
+                      "path":  "screenshots/before_r97b.png",
+                      "bytes":  835286
+                  },
+                  {
+                      "path":  "tools/build_r97b_v1_polish_preview.cjs",
+                      "bytes":  13980
+                  },
+                  {
+                      "path":  "tools/capture_r97b_v1_visual_smoke.cjs",
+                      "bytes":  12965
+                  },
+                  {
+                      "path":  "validator/validate_1013V_V1_r97b_visual_baseline.py",
+                      "bytes":  7490
+                  },
+                  {
+                      "path":  "validator_result.json",
+                      "bytes":  298
+                  },
+                  {
+                      "path":  "visual_smoke_result.json",
+                      "bytes":  318
+                  }
+              ]
+}
